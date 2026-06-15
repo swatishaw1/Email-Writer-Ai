@@ -19,7 +19,7 @@ public class EmailGeneratorService {
     /*Previously I did it with webClient now I can use The gen Ai Module for that
     previously I need to configure the url and key here I only have to configure the key and model
     Again I need to add headers and also content-type here it is handled all by the genAi module
-    In webCilent I need to get the text by myself via JSonObject rootNode tree but here it's just response.text(); */
+    In webClient I need to get the text by myself via JSonObject rootNode tree but here it's just response.text(); */
     public String generateEmailReply(EmailRequest emailRequest) {
         String prompt = buildPrompt(emailRequest);
         GenerateContentResponse response = geminiClient.models.generateContent(
